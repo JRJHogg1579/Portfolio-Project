@@ -1,0 +1,16 @@
+﻿  LoadingState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'LoadingState.cpp')
+  
+  SailingState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'SailingState.cpp')
+  
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\SailingState.cpp(354,17): warning C4552: '+': result of expression not used
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\SailingState.cpp(616,182): warning C4390: ';': empty controlled statement found; is this the intent?
+  Generating code
+  33 of 1781 functions ( 1.9%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    51 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  ProjectSailing.vcxproj -> G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\Release\ProjectSailing.exe

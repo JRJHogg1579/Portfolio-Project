@@ -1,0 +1,17 @@
+﻿  LoadingState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'LoadingState.cpp')
+  
+  ObjectManager.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ObjectManager.cpp(15,20): warning C4018: '<': signed/unsigned mismatch
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ObjectManager.cpp(25,20): warning C4018: '<': signed/unsigned mismatch
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ObjectManager.cpp(38,20): warning C4018: '<': signed/unsigned mismatch
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ObjectManager.cpp(46,20): warning C4018: '<': signed/unsigned mismatch
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ObjectManager.cpp(54,20): warning C4018: '<': signed/unsigned mismatch
+  OptionsState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'OptionsState.cpp')
+  
+  Generating Code...
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ObjectManager.cpp(61,1): warning C4715: 'ObjectManager::FindObjectOfType': not all control paths return a value
+  ProjectSailing.vcxproj -> G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\Debug\ProjectSailing.exe

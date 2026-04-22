@@ -1,0 +1,873 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\SailingState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\SailingState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\LoadingState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\LoadingState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\noBump.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\noBump.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Sun.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Sun.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Island.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Island.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\OptionManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ObjectManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\ObjectManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\SailingState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\SailingState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MainMenuState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\MainMenuState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MenuButton.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\MenuButton.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RuntimeManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\RuntimeManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\StateMachine.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\StateMachine.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Boat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Boat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RuntimeManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\RuntimeManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RenderManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\RenderManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\InputHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\InputHandler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionsState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\OptionsState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RenderManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\RenderManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Fish.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Fish.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\InputHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\InputHandler.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionsState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\OptionsState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ObjectManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\ObjectManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MenuButton.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\MenuButton.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MainMenuState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\MainMenuState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\LoadingState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\LoadingState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\StateMachine.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\StateMachine.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\GameStateBase.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\GameStateBase.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishShader.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\FishShader.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FIsh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\FIsh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\FishShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FishingRod.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\FishingRod.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\BoatShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\BoatShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\BoatShader.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\BoatShader.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Shader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Shader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishingRodShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\FishingRodShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FishingRod.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\FishingRod.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Mesh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Mesh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Texture.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Texture.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Island.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Island.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Boat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Boat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\transform.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\transform.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\TextChar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\TextChar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Skybox.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Skybox.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Tree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\Tree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\UiFboShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:res\\Shaders\\UiFboShader.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ResourceManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10323CB7-AD94-42FB-9A3D-ED08636A3FD2}|ProjectSailing\\ProjectSailing.vcxproj|solutionrelative:ProjectSailing\\ResourceManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 107,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Shader.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Shader.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Shader.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Shader.h",
+              "RelativeToolTip": "ProjectSailing\\Shader.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T03:11:11.102Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Mesh.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Mesh.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Mesh.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Mesh.h",
+              "RelativeToolTip": "ProjectSailing\\Mesh.h",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-18T09:03:17.276Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Texture.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Texture.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Texture.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Texture.h",
+              "RelativeToolTip": "ProjectSailing\\Texture.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-18T09:04:02.995Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SailingState.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\SailingState.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\SailingState.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\SailingState.h",
+              "RelativeToolTip": "ProjectSailing\\SailingState.h",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-17T17:34:20.381Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainMenuState.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MainMenuState.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\MainMenuState.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MainMenuState.h",
+              "RelativeToolTip": "ProjectSailing\\MainMenuState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T02:30:46.206Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OptionsState.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionsState.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\OptionsState.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionsState.h",
+              "RelativeToolTip": "ProjectSailing\\OptionsState.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T02:28:52.885Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OptionManager.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionManager.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\OptionManager.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionManager.h",
+              "RelativeToolTip": "ProjectSailing\\OptionManager.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T06:13:25.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MenuButton.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MenuButton.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\MenuButton.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MenuButton.h",
+              "RelativeToolTip": "ProjectSailing\\MenuButton.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T04:32:10.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GameObject.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\GameObject.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\GameObject.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\GameObject.h",
+              "RelativeToolTip": "ProjectSailing\\GameObject.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T02:49:31.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StateMachine.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\StateMachine.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\StateMachine.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\StateMachine.h",
+              "RelativeToolTip": "ProjectSailing\\StateMachine.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T02:39:03.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GameStateBase.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\GameStateBase.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\GameStateBase.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\GameStateBase.h",
+              "RelativeToolTip": "ProjectSailing\\GameStateBase.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T02:29:46.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Fish.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Fish.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Fish.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Fish.h",
+              "RelativeToolTip": "ProjectSailing\\Fish.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-22T00:20:58.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FishingRod.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FishingRod.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\FishingRod.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FishingRod.h",
+              "RelativeToolTip": "ProjectSailing\\FishingRod.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T18:14:15.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RuntimeManager.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RuntimeManager.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\RuntimeManager.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RuntimeManager.h",
+              "RelativeToolTip": "ProjectSailing\\RuntimeManager.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T20:20:40.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Boat.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Boat.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Boat.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Boat.h",
+              "RelativeToolTip": "ProjectSailing\\Boat.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-19T11:58:24.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InputHandler.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\InputHandler.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\InputHandler.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\InputHandler.h",
+              "RelativeToolTip": "ProjectSailing\\InputHandler.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-20T18:34:52.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TextChar.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\TextChar.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\TextChar.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\TextChar.h",
+              "RelativeToolTip": "ProjectSailing\\TextChar.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-20T14:28:46.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Camera.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Camera.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Camera.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Camera.h",
+              "RelativeToolTip": "ProjectSailing\\Camera.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-19T13:07:55.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Tree.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Tree.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Tree.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Tree.h",
+              "RelativeToolTip": "ProjectSailing\\Tree.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-16T10:01:00.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UiFboShader.vert",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\UiFboShader.vert",
+              "RelativeDocumentMoniker": "res\\Shaders\\UiFboShader.vert",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\UiFboShader.vert",
+              "RelativeToolTip": "res\\Shaders\\UiFboShader.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-17T18:15:16.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "transform.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\transform.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\transform.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\transform.h",
+              "RelativeToolTip": "ProjectSailing\\transform.h",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAlwB8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-20T14:13:02.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Skybox.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Skybox.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Skybox.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Skybox.h",
+              "RelativeToolTip": "ProjectSailing\\Skybox.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-17T17:47:58.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RenderManager.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RenderManager.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\RenderManager.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RenderManager.h",
+              "RelativeToolTip": "ProjectSailing\\RenderManager.h",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T02:32:06.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ObjectManager.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ObjectManager.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\ObjectManager.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ObjectManager.h",
+              "RelativeToolTip": "ProjectSailing\\ObjectManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T12:16:19.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ResourceManager.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ResourceManager.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\ResourceManager.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ResourceManager.h",
+              "RelativeToolTip": "ProjectSailing\\ResourceManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-15T02:33:24.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoadingState.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\LoadingState.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\LoadingState.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\LoadingState.h",
+              "RelativeToolTip": "ProjectSailing\\LoadingState.h",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-17T15:07:45.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Island.h",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Island.h",
+              "RelativeDocumentMoniker": "ProjectSailing\\Island.h",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Island.h",
+              "RelativeToolTip": "ProjectSailing\\Island.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-20T15:06:15.55Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 149,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Boat.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Boat.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\Boat.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Boat.cpp",
+              "RelativeToolTip": "ProjectSailing\\Boat.cpp",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-19T12:01:23.876Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SailingState.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\SailingState.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\SailingState.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\SailingState.cpp",
+              "RelativeToolTip": "ProjectSailing\\SailingState.cpp",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAAAAwBAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-17T17:36:17.031Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Island.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Island.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\Island.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Island.cpp",
+              "RelativeToolTip": "ProjectSailing\\Island.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-20T15:08:02.804Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FishingRod.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FishingRod.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\FishingRod.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\FishingRod.cpp",
+              "RelativeToolTip": "ProjectSailing\\FishingRod.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T19:54:53.83Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OptionsState.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionsState.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\OptionsState.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\OptionsState.cpp",
+              "RelativeToolTip": "ProjectSailing\\OptionsState.cpp",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAAA8BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T02:30:22.158Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "noBump.frag",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\noBump.frag",
+              "RelativeDocumentMoniker": "res\\Shaders\\noBump.frag",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\noBump.frag",
+              "RelativeToolTip": "res\\Shaders\\noBump.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T07:00:29.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sun.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Sun.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\Sun.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Sun.cpp",
+              "RelativeToolTip": "ProjectSailing\\Sun.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T06:59:11.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Application.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Application.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\Application.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Application.cpp",
+              "RelativeToolTip": "ProjectSailing\\Application.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T05:54:05.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuButton.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MenuButton.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\MenuButton.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MenuButton.cpp",
+              "RelativeToolTip": "ProjectSailing\\MenuButton.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T03:39:19.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainMenuState.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MainMenuState.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\MainMenuState.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\MainMenuState.cpp",
+              "RelativeToolTip": "ProjectSailing\\MainMenuState.cpp",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAG8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T03:18:53.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ObjectManager.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ObjectManager.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\ObjectManager.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\ObjectManager.cpp",
+              "RelativeToolTip": "ProjectSailing\\ObjectManager.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T03:15:08.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StateMachine.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\StateMachine.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\StateMachine.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\StateMachine.cpp",
+              "RelativeToolTip": "ProjectSailing\\StateMachine.cpp",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T02:34:59.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BoatShader.frag",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\BoatShader.frag",
+              "RelativeDocumentMoniker": "res\\Shaders\\BoatShader.frag",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\BoatShader.frag",
+              "RelativeToolTip": "res\\Shaders\\BoatShader.frag",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T01:58:17.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BoatShader.vert",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\BoatShader.vert",
+              "RelativeDocumentMoniker": "res\\Shaders\\BoatShader.vert",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\BoatShader.vert",
+              "RelativeToolTip": "res\\Shaders\\BoatShader.vert",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T01:57:41.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Source.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\Source.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Source.cpp",
+              "RelativeToolTip": "ProjectSailing\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T01:45:52.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Fish.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Fish.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\Fish.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\Fish.cpp",
+              "RelativeToolTip": "ProjectSailing\\Fish.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T00:25:00.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FishingRodShader.vert",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishingRodShader.vert",
+              "RelativeDocumentMoniker": "res\\Shaders\\FishingRodShader.vert",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishingRodShader.vert",
+              "RelativeToolTip": "res\\Shaders\\FishingRodShader.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T01:06:20.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FishShader.vert",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishShader.vert",
+              "RelativeDocumentMoniker": "res\\Shaders\\FishShader.vert",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishShader.vert",
+              "RelativeToolTip": "res\\Shaders\\FishShader.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T01:04:14.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FishShader.frag",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishShader.frag",
+              "RelativeDocumentMoniker": "res\\Shaders\\FishShader.frag",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\res\\Shaders\\FishShader.frag",
+              "RelativeToolTip": "res\\Shaders\\FishShader.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T01:04:08.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RuntimeManager.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RuntimeManager.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\RuntimeManager.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RuntimeManager.cpp",
+              "RelativeToolTip": "ProjectSailing\\RuntimeManager.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T20:20:31.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InputHandler.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\InputHandler.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\InputHandler.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\InputHandler.cpp",
+              "RelativeToolTip": "ProjectSailing\\InputHandler.cpp",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwD8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-20T18:34:48.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RenderManager.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RenderManager.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\RenderManager.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\RenderManager.cpp",
+              "RelativeToolTip": "ProjectSailing\\RenderManager.cpp",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-20T01:33:27.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingState.cpp",
+              "DocumentMoniker": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\LoadingState.cpp",
+              "RelativeDocumentMoniker": "ProjectSailing\\LoadingState.cpp",
+              "ToolTip": "G:\\Coding in G\\Coding Shite\\GCU\\Portfolio\\ProjectSailing\\ProjectSailing\\ProjectSailing\\LoadingState.cpp",
+              "RelativeToolTip": "ProjectSailing\\LoadingState.cpp",
+              "ViewState": "AgIAABcAAAAAAAAAAAD4v2MAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-17T15:11:28.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

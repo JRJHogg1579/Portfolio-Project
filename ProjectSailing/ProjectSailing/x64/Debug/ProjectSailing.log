@@ -1,0 +1,245 @@
+﻿  Application.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Application.cpp')
+  
+  Ball.cpp
+  BowlingBall.cpp
+  BowlingPin.cpp
+  BowlingState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BowlingState.cpp')
+  
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\BowlingState.cpp(396,20): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\BowlingState.cpp(398,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Camera.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305: '=': truncation from 'double' to 'T'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:         ]
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305: '=': truncation from 'double' to 'T'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:         ]
+  Crosshair.cpp
+  Display.cpp
+  FireEffect.cpp
+  FrameBufferObject.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBufferObject.cpp(16,44): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBufferObject.cpp(16,41): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBufferObject.cpp(24,65): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBufferObject.cpp(24,62): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+  GameOverState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'GameOverState.cpp')
+  
+  InputHandler.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(21,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(22,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(26,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(26,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(28,96): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(28,70): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  LoadingGameState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'LoadingGameState.cpp')
+  
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\LoadingGameState.cpp(6,19): warning C4267: '+=': conversion from 'size_t' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\LoadingGameState.cpp(7,19): warning C4267: '+=': conversion from 'size_t' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\LoadingGameState.cpp(8,19): warning C4267: '+=': conversion from 'size_t' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\LoadingGameState.cpp(114,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\LoadingGameState.cpp(198,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  MainMenuState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'MainMenuState.cpp')
+  
+  MenuButton.cpp
+  Mesh.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Mesh.cpp(25,32): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Mesh.cpp(62,9): warning C4930: 'Sphere meshSphere(void)': prototyped function not called (was a variable definition intended?)
+  Missile.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Missile.cpp')
+  
+  noiseutils.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\noiseutils.cpp(61,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\noiseutils.cpp(62,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\noiseutils.cpp(867,42): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  obj_loader.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(27,37): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(84,29): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(121,58): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(136,53): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(164,22): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(262,30): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(296,30): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(329,30): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(378,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(386,28): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+  Platform.cpp
+  Generating Code...
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(301,1): warning C4715: 'InputHandler::IsMouseDown': not all control paths return a value
+  Compiling...
+  RocketLauncher.cpp
+  ScoreBox.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ScoreBox.cpp(211,11): warning C4101: 'tex': unreferenced local variable
+  Shader.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Shader.cpp(89,26): warning C4267: '=': conversion from 'size_t' to 'GLint', possible loss of data
+  Skybox.cpp
+  Source.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Missile.h(13,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+  StateMachine.cpp
+  TextBox.cpp
+  Texture.cpp
+  Generating Code...
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\ScoreBox.cpp(228,1): warning C4715: 'ScoreBox::GetTextures': not all control paths return a value
+TextBox.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Texture.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Missile.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Platform.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+RocketLauncher.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Crosshair.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+FireEffect.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+MenuButton.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Ball.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+BowlingPin.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+BowlingState.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+TextBox.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+Missile.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+Platform.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+RocketLauncher.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+Crosshair.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+FireEffect.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+MenuButton.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+Ball.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+BowlingPin.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+BowlingState.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+TextBox.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+Missile.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+Platform.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+RocketLauncher.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+Crosshair.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+FireEffect.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+MenuButton.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+Ball.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+BowlingPin.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+BowlingState.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+Platform.obj : error LNK2001: unresolved external symbol __imp___glewUniform3fv
+Ball.obj : error LNK2001: unresolved external symbol __imp___glewUniform3fv
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniform3fv
+BowlingPin.obj : error LNK2001: unresolved external symbol __imp___glewUniform3fv
+Missile.obj : error LNK2001: unresolved external symbol __imp___glewUniform3fv
+Platform.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+Ball.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+BowlingPin.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+Missile.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+BowlingBall.obj : error LNK2019: unresolved external symbol __imp___glewUniform1f referenced in function "public: void __cdecl Shader::setFloat(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,float)const " (?setFloat@Shader@@QEBAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@M@Z)
+FireEffect.obj : error LNK2001: unresolved external symbol __imp___glewUniform1f
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewUniform1f
+Missile.obj : error LNK2001: unresolved external symbol __imp___glewUniform1f
+BowlingState.obj : error LNK2019: unresolved external symbol SDL_ShowCursor referenced in function "public: void __cdecl InputHandler::SetCursorVisibility(bool)" (?SetCursorVisibility@InputHandler@@QEAAX_N@Z)
+GameOverState.obj : error LNK2001: unresolved external symbol SDL_ShowCursor
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewBindBuffer referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewBindBuffer
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewBindBuffer
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewBindBuffer
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewBufferData referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewBufferData
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewBufferData
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewBufferData
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewGenBuffers referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewGenBuffers
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewGenBuffers
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewGenBuffers
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewEnableVertexAttribArray referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewEnableVertexAttribArray
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewEnableVertexAttribArray
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewEnableVertexAttribArray
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewVertexAttribPointer referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewVertexAttribPointer
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewVertexAttribPointer
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewVertexAttribPointer
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewBindFramebuffer referenced in function "public: void __cdecl BowlingState::CreateDepthMap(void)" (?CreateDepthMap@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewBindFramebuffer
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewFramebufferTexture2D referenced in function "public: void __cdecl BowlingState::CreateDepthMap(void)" (?CreateDepthMap@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewFramebufferTexture2D
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewGenFramebuffers referenced in function "public: void __cdecl BowlingState::CreateDepthMap(void)" (?CreateDepthMap@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewGenFramebuffers
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewBindVertexArray referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewBindVertexArray
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewBindVertexArray
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewBindVertexArray
+BowlingState.obj : error LNK2019: unresolved external symbol __imp___glewGenVertexArrays referenced in function "public: void __cdecl BowlingState::CreateQuad(void)" (?CreateQuad@BowlingState@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2001: unresolved external symbol __imp___glewGenVertexArrays
+Mesh.obj : error LNK2001: unresolved external symbol __imp___glewGenVertexArrays
+Skybox.obj : error LNK2001: unresolved external symbol __imp___glewGenVertexArrays
+Display.obj : error LNK2019: unresolved external symbol SDL_CreateWindow referenced in function "public: void __cdecl Display::initDisplay(void)" (?initDisplay@Display@@QEAAXXZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_DestroyWindow referenced in function "public: __cdecl Display::~Display(void)" (??1Display@@QEAA@XZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_GL_SetAttribute referenced in function "public: void __cdecl Display::initDisplay(void)" (?initDisplay@Display@@QEAAXXZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_GL_CreateContext referenced in function "public: void __cdecl Display::initDisplay(void)" (?initDisplay@Display@@QEAAXXZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_GL_SwapWindow referenced in function "public: void __cdecl Display::swapBuffer(void)" (?swapBuffer@Display@@QEAAXXZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_GL_DeleteContext referenced in function "public: __cdecl Display::~Display(void)" (??1Display@@QEAA@XZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_Init referenced in function "public: void __cdecl Display::initDisplay(void)" (?initDisplay@Display@@QEAAXXZ)
+Display.obj : error LNK2019: unresolved external symbol SDL_Quit referenced in function "public: __cdecl Display::~Display(void)" (??1Display@@QEAA@XZ)
+Display.obj : error LNK2019: unresolved external symbol __imp_glewInit referenced in function "public: void __cdecl Display::initDisplay(void)" (?initDisplay@Display@@QEAAXXZ)
+FrameBufferObject.obj : error LNK2019: unresolved external symbol __imp___glewBindRenderbuffer referenced in function "public: void __cdecl FrameBufferObject::GenerateFBO(float,float,class Shader *)" (?GenerateFBO@FrameBufferObject@@QEAAXMMPEAVShader@@@Z)
+FrameBufferObject.obj : error LNK2019: unresolved external symbol __imp___glewCheckFramebufferStatus referenced in function "public: void __cdecl FrameBufferObject::GenerateFBO(float,float,class Shader *)" (?GenerateFBO@FrameBufferObject@@QEAAXMMPEAVShader@@@Z)
+FrameBufferObject.obj : error LNK2019: unresolved external symbol __imp___glewFramebufferRenderbuffer referenced in function "public: void __cdecl FrameBufferObject::GenerateFBO(float,float,class Shader *)" (?GenerateFBO@FrameBufferObject@@QEAAXMMPEAVShader@@@Z)
+FrameBufferObject.obj : error LNK2019: unresolved external symbol __imp___glewGenRenderbuffers referenced in function "public: void __cdecl FrameBufferObject::GenerateFBO(float,float,class Shader *)" (?GenerateFBO@FrameBufferObject@@QEAAXMMPEAVShader@@@Z)
+FrameBufferObject.obj : error LNK2019: unresolved external symbol __imp___glewRenderbufferStorage referenced in function "public: void __cdecl FrameBufferObject::GenerateFBO(float,float,class Shader *)" (?GenerateFBO@FrameBufferObject@@QEAAXMMPEAVShader@@@Z)
+InputHandler.obj : error LNK2019: unresolved external symbol SDL_GetKeyboardFocus referenced in function "public: void __cdecl InputHandler::Update(class StateMachine *,class Display *,struct Camera *)" (?Update@InputHandler@@QEAAXPEAVStateMachine@@PEAVDisplay@@PEAUCamera@@@Z)
+InputHandler.obj : error LNK2019: unresolved external symbol SDL_GetMouseState referenced in function "public: struct glm::tvec2<float,0> __cdecl InputHandler::GetMouseScreenPos(void)" (?GetMouseScreenPos@InputHandler@@QEAA?AU?$tvec2@M$0A@@glm@@XZ)
+InputHandler.obj : error LNK2019: unresolved external symbol SDL_WarpMouseInWindow referenced in function "public: void __cdecl InputHandler::Update(class StateMachine *,class Display *,struct Camera *)" (?Update@InputHandler@@QEAAXPEAVStateMachine@@PEAVDisplay@@PEAUCamera@@@Z)
+InputHandler.obj : error LNK2019: unresolved external symbol SDL_PollEvent referenced in function "public: void __cdecl InputHandler::Update(class StateMachine *,class Display *,struct Camera *)" (?Update@InputHandler@@QEAAXPEAVStateMachine@@PEAVDisplay@@PEAUCamera@@@Z)
+LoadingGameState.obj : error LNK2019: unresolved external symbol "public: virtual __cdecl noise::module::Module::~Module(void)" (??1Module@module@noise@@UEAA@XZ) referenced in function "public: virtual __cdecl noise::module::Perlin::~Perlin(void)" (??1Perlin@module@noise@@UEAA@XZ)
+LoadingGameState.obj : error LNK2019: unresolved external symbol "public: __cdecl noise::module::Perlin::Perlin(void)" (??0Perlin@module@noise@@QEAA@XZ) referenced in function "public: virtual void __cdecl LoadingGameState::Update(float)" (?Update@LoadingGameState@@UEAAXM@Z)
+Mesh.obj : error LNK2019: unresolved external symbol __imp___glewDeleteVertexArrays referenced in function "public: __cdecl Mesh::~Mesh(void)" (??1Mesh@@QEAA@XZ)
+noiseutils.obj : error LNK2019: unresolved external symbol "public: __cdecl noise::model::Cylinder::Cylinder(void)" (??0Cylinder@model@noise@@QEAA@XZ) referenced in function "public: virtual void __cdecl noise::utils::NoiseMapBuilderCylinder::Build(void)" (?Build@NoiseMapBuilderCylinder@utils@noise@@UEAAXXZ)
+noiseutils.obj : error LNK2019: unresolved external symbol "public: double __cdecl noise::model::Cylinder::GetValue(double,double)const " (?GetValue@Cylinder@model@noise@@QEBANNN@Z) referenced in function "public: virtual void __cdecl noise::utils::NoiseMapBuilderCylinder::Build(void)" (?Build@NoiseMapBuilderCylinder@utils@noise@@UEAAXXZ)
+noiseutils.obj : error LNK2019: unresolved external symbol "public: __cdecl noise::model::Plane::Plane(void)" (??0Plane@model@noise@@QEAA@XZ) referenced in function "public: virtual void __cdecl noise::utils::NoiseMapBuilderPlane::Build(void)" (?Build@NoiseMapBuilderPlane@utils@noise@@UEAAXXZ)
+noiseutils.obj : error LNK2019: unresolved external symbol "public: double __cdecl noise::model::Plane::GetValue(double,double)const " (?GetValue@Plane@model@noise@@QEBANNN@Z) referenced in function "public: virtual void __cdecl noise::utils::NoiseMapBuilderPlane::Build(void)" (?Build@NoiseMapBuilderPlane@utils@noise@@UEAAXXZ)
+noiseutils.obj : error LNK2019: unresolved external symbol "public: __cdecl noise::model::Sphere::Sphere(void)" (??0Sphere@model@noise@@QEAA@XZ) referenced in function "public: virtual void __cdecl noise::utils::NoiseMapBuilderSphere::Build(void)" (?Build@NoiseMapBuilderSphere@utils@noise@@UEAAXXZ)
+noiseutils.obj : error LNK2019: unresolved external symbol "public: double __cdecl noise::model::Sphere::GetValue(double,double)const " (?GetValue@Sphere@model@noise@@QEBANNN@Z) referenced in function "public: virtual void __cdecl noise::utils::NoiseMapBuilderSphere::Build(void)" (?Build@NoiseMapBuilderSphere@utils@noise@@UEAAXXZ)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewAttachShader referenced in function "public: void __cdecl Shader::Init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?Init@Shader@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewBindAttribLocation referenced in function "public: void __cdecl Shader::Init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?Init@Shader@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewCompileShader referenced in function "public: unsigned int __cdecl Shader::CreateShader(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,unsigned int)" (?CreateShader@Shader@@QEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewCreateProgram referenced in function "public: void __cdecl Shader::Init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?Init@Shader@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewCreateShader referenced in function "public: unsigned int __cdecl Shader::CreateShader(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,unsigned int)" (?CreateShader@Shader@@QEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewDeleteProgram referenced in function "public: __cdecl Shader::~Shader(void)" (??1Shader@@QEAA@XZ)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewDeleteShader referenced in function "public: __cdecl Shader::~Shader(void)" (??1Shader@@QEAA@XZ)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewDetachShader referenced in function "public: __cdecl Shader::~Shader(void)" (??1Shader@@QEAA@XZ)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewGetProgramInfoLog referenced in function "public: void __cdecl Shader::CheckShaderError(unsigned int,unsigned int,bool,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?CheckShaderError@Shader@@QEAAXII_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewGetProgramiv referenced in function "public: void __cdecl Shader::CheckShaderError(unsigned int,unsigned int,bool,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?CheckShaderError@Shader@@QEAAXII_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewGetShaderInfoLog referenced in function "public: void __cdecl Shader::CheckShaderError(unsigned int,unsigned int,bool,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?CheckShaderError@Shader@@QEAAXII_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewGetShaderiv referenced in function "public: void __cdecl Shader::CheckShaderError(unsigned int,unsigned int,bool,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?CheckShaderError@Shader@@QEAAXII_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewLinkProgram referenced in function "public: void __cdecl Shader::Init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?Init@Shader@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewShaderSource referenced in function "public: unsigned int __cdecl Shader::CreateShader(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,unsigned int)" (?CreateShader@Shader@@QEAAIAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@I@Z)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewUseProgram referenced in function "public: void __cdecl Shader::Bind(void)" (?Bind@Shader@@QEAAXXZ)
+Shader.obj : error LNK2019: unresolved external symbol __imp___glewValidateProgram referenced in function "public: void __cdecl Shader::Init(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?Init@Shader@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@00@Z)
+Skybox.obj : error LNK2019: unresolved external symbol stbi_load referenced in function "public: void __cdecl Skybox::Initialise(void)" (?Initialise@Skybox@@QEAAXXZ)
+Texture.obj : error LNK2001: unresolved external symbol stbi_load
+Skybox.obj : error LNK2019: unresolved external symbol stbi_image_free referenced in function "public: void __cdecl Skybox::Initialise(void)" (?Initialise@Skybox@@QEAAXXZ)
+Texture.obj : error LNK2001: unresolved external symbol stbi_image_free
+MSVCRTD.lib(exe_main.obj) : error LNK2019: unresolved external symbol main referenced in function "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ)
+..\\deps\include\Perlin\bin\libnoise.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\deps\lib\SDL2.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\deps\lib\SDL2main.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\deps\lib\OpenAL32.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\deps\lib\glew32.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\x64\Debug\ProjectSailing.exe : fatal error LNK1120: 63 unresolved externals

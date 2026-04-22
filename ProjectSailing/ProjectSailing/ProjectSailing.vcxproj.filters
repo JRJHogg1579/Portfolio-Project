@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Managers">
+      <UniqueIdentifier>{d3f83f7b-7365-44f5-9d69-dd99daf2f33e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Managers\Header Files">
+      <UniqueIdentifier>{ae6c773d-33cc-4ff5-b20e-ed1c998d01b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Managers\Source Files">
+      <UniqueIdentifier>{1b0650f8-dc7d-467e-bca3-c03e7301e4c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects">
+      <UniqueIdentifier>{374ff076-7b91-4198-9077-856d34fed9b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects\Header Files">
+      <UniqueIdentifier>{a4b45093-dc40-4c82-a6ce-59b32181209c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects\Source Files">
+      <UniqueIdentifier>{a885d92b-7d98-488a-9279-161c891ad0b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{01ce46a3-715f-4e00-8c1b-e5db13738c99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Header Files">
+      <UniqueIdentifier>{14a5ca38-9a97-476f-96ce-fe3ee6e263d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Source Files">
+      <UniqueIdentifier>{8282e3c0-faed-4638-8df9-a8fcae3aba19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Shaders\FBO Shaders">
+      <UniqueIdentifier>{d2471145-38eb-4ab3-9d29-77bc4b1b55cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\Object Shaders">
+      <UniqueIdentifier>{3cf7ba98-f5db-487b-b218-b154c542a586}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\UI Shaders">
+      <UniqueIdentifier>{e8a78427-0139-4453-8beb-ad41ca0af8eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility">
+      <UniqueIdentifier>{81be56a2-5956-4756-9e17-c1c703ab94a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\Header Files">
+      <UniqueIdentifier>{fec78119-3cbb-4560-bce9-13e0954ff960}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utility\Source Files">
+      <UniqueIdentifier>{f54a16cd-041d-40a2-ae77-49daec7653ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="States">
+      <UniqueIdentifier>{379b746c-90c6-482e-b1d1-af0d92d56221}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="States\Header Files">
+      <UniqueIdentifier>{8ddd5813-3f9e-4fea-89ff-ac598e714661}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="States\Source Files">
+      <UniqueIdentifier>{d7e9ba36-6749-4679-841f-4bbc226db67e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\FBO Shaders\Frag">
+      <UniqueIdentifier>{578a2e09-ca66-4e0e-ad6b-6652f3ca0117}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\FBO Shaders\Vert">
+      <UniqueIdentifier>{2447cf58-de7d-4085-8364-1f08c3f60012}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\UI Shaders\Frag">
+      <UniqueIdentifier>{8d1cf3be-7482-403c-ae2e-fe9ad3995000}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\UI Shaders\Vert">
+      <UniqueIdentifier>{eac43f9f-a8d4-4df8-846d-dde614e18d4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\Object Shaders\Frag">
+      <UniqueIdentifier>{9a6ce54a-482b-4bbd-bb1c-3bf7356ac724}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\Object Shaders\Vert">
+      <UniqueIdentifier>{5c5302d4-e99d-464b-82f7-370aae3205d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Unsorted">
+      <UniqueIdentifier>{a3ebe736-e69f-4f3f-b31b-7fc88556a297}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Unsorted\Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Unsorted\Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Shaders\FBO Shaders\Geom">
+      <UniqueIdentifier>{28ed9e38-45e2-4458-b5d1-beeee7666906}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Skybox.cpp">
+      <Filter>Unsorted\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RuntimeManager.cpp">
+      <Filter>Managers\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Tree.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderManager.cpp">
+      <Filter>Managers\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectManager.cpp">
+      <Filter>Managers\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ResourceManager.cpp">
+      <Filter>Managers\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TextChar.cpp">
+      <Filter>UI\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TextField.cpp">
+      <Filter>UI\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Slider.cpp">
+      <Filter>UI\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Application.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Display.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Shader.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StateMachine.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="obj_loader.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="noiseutils.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InputHandler.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameBuffer.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stb_image.c">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainMenuState.cpp">
+      <Filter>States\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionManager.cpp">
+      <Filter>Managers\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UBOManager.cpp">
+      <Filter>Managers\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuButton.cpp">
+      <Filter>UI\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadingState.cpp">
+      <Filter>States\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SailingState.cpp">
+      <Filter>States\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Canvas.cpp">
+      <Filter>UI\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Ball.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Sun.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Water.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Boat.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Icon.cpp">
+      <Filter>UI\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Island.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FishingRod.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Fish.cpp">
+      <Filter>GameObjects\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source.cpp">
+      <Filter>Utility\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionsState.cpp">
+      <Filter>States\Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\res\Shaders\noBump.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\res\Shaders\noBump.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\res\Shaders\SkyboxShader.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\res\Shaders\SkyboxShader.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\res\Shaders\UiFboShader.frag">
+      <Filter>Shaders\FBO Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\CrosshairFBOShader.vert">
+      <Filter>Shaders\FBO Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\ScreenFboShader.vert">
+      <Filter>Shaders\FBO Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\UiFboShader.vert">
+      <Filter>Shaders\FBO Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\CrosshairFBOShader.frag">
+      <Filter>Shaders\FBO Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\ScreenFboShader.frag">
+      <Filter>Shaders\FBO Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\CrosshairShader.vert">
+      <Filter>Shaders\UI Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\TextBoxShader.Frag">
+      <Filter>Shaders\UI Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\TextShader.frag">
+      <Filter>Shaders\UI Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\TextBoxShader.vert">
+      <Filter>Shaders\UI Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\TextShader.vert">
+      <Filter>Shaders\UI Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\CrosshairShader.frag">
+      <Filter>Shaders\UI Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\TreeShader.frag">
+      <Filter>Shaders\Object Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\TreeShader.vert">
+      <Filter>Shaders\Object Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\WaterShader.frag">
+      <Filter>Shaders\FBO Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\WaterShader.Geom">
+      <Filter>Shaders\FBO Shaders\Geom</Filter>
+    </None>
+    <None Include="..\res\Shaders\WaterShader.vert">
+      <Filter>Shaders\FBO Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\BoatShader.frag">
+      <Filter>Shaders\Object Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\BoatShader.vert">
+      <Filter>Shaders\Object Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\TerrainShader.frag">
+      <Filter>Shaders\Object Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\TerrainShader.vert">
+      <Filter>Shaders\Object Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\FishingRodShader.frag">
+      <Filter>Shaders\Object Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\FishingRodShader.vert">
+      <Filter>Shaders\Object Shaders\Vert</Filter>
+    </None>
+    <None Include="..\res\Shaders\FishShader.frag">
+      <Filter>Shaders\Object Shaders\Frag</Filter>
+    </None>
+    <None Include="..\res\Shaders\FishShader.vert">
+      <Filter>Shaders\Object Shaders\Vert</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Skybox.h">
+      <Filter>Unsorted\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RuntimeManager.h">
+      <Filter>Managers\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Tree.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderManager.h">
+      <Filter>Managers\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectManager.h">
+      <Filter>Managers\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ResourceManager.h">
+      <Filter>Managers\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Slider.h">
+      <Filter>UI\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TextChar.h">
+      <Filter>UI\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TextField.h">
+      <Filter>UI\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Application.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="noiseutils.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="obj_loader.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Shader.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StateMachine.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image_write.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="transform.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InputHandler.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameBuffer.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GameStateBase.h">
+      <Filter>States\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainMenuState.h">
+      <Filter>States\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionManager.h">
+      <Filter>Managers\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UBOManager.h">
+      <Filter>Managers\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuButton.h">
+      <Filter>UI\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LoadingState.h">
+      <Filter>States\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SailingState.h">
+      <Filter>States\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Canvas.h">
+      <Filter>UI\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Ball.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Sun.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Water.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Boat.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Icon.h">
+      <Filter>UI\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Island.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FishingRod.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Fish.h">
+      <Filter>GameObjects\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Display.h">
+      <Filter>Utility\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionsState.h">
+      <Filter>States\Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

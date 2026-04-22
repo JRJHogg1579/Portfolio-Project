@@ -1,0 +1,200 @@
+﻿  Application.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Application.cpp')
+  
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Application.cpp(31,67): warning C4244: '=': conversion from '_Rep' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Application.cpp(31,67): warning C4244:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Application.cpp(31,67): warning C4244:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Application.cpp(31,67): warning C4244:             _Rep=double
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Application.cpp(31,67): warning C4244:         ]
+  Ball.cpp
+  BowlingBall.cpp
+  BowlingPin.cpp
+  Camera.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305: '=': truncation from 'double' to 'T'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(32,15): warning C4305:         ]
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305: '=': truncation from 'double' to 'T'
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Camera.cpp(36,15): warning C4305:         ]
+  Canvas.cpp
+  Crosshair.cpp
+  Display.cpp
+  FireEffect.cpp
+  FrameBuffer.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBuffer.cpp(13,44): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBuffer.cpp(13,41): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBuffer.cpp(21,65): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\FrameBuffer.cpp(21,62): warning C4244: 'argument': conversion from 'float' to 'GLsizei', possible loss of data
+  InputHandler.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'InputHandler.cpp')
+  
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(33,37): warning C4244: 'argument': conversion from 'T' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(33,37): warning C4244:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(33,37): warning C4244:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(33,37): warning C4244:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(33,37): warning C4244:         ]
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(34,37): warning C4244: 'argument': conversion from 'T' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(34,37): warning C4244:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(34,37): warning C4244:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(34,37): warning C4244:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(34,37): warning C4244:         ]
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(38,82): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(38,64): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,141): warning C4244: 'argument': conversion from 'T' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,141): warning C4244:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,141): warning C4244:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,141): warning C4244:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,141): warning C4244:         ]
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,103): warning C4244: 'argument': conversion from 'T' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,103): warning C4244:         with
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,103): warning C4244:         [
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,103): warning C4244:             T=float
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\InputHandler.cpp(40,103): warning C4244:         ]
+  LoadingState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'LoadingState.cpp')
+  
+  MainMenuState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'MainMenuState.cpp')
+  
+  MenuButton.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'MenuButton.cpp')
+  
+  Mesh.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Mesh.cpp(25,32): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Mesh.cpp(69,9): warning C4930: 'Sphere meshSphere(void)': prototyped function not called (was a variable definition intended?)
+  Missile.cpp
+  noiseutils.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\noiseutils.cpp(61,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\noiseutils.cpp(62,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\noiseutils.cpp(867,42): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  ObjectManager.cpp
+  obj_loader.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(27,37): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(84,29): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(121,58): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(136,53): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(164,22): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(262,30): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(296,30): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(329,30): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(378,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\obj_loader.cpp(386,28): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+  OptionManager.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'OptionManager.cpp')
+  
+  Compiling...
+  Platform.cpp
+  RenderManager.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'RenderManager.cpp')
+  
+  ResourceManager.cpp
+  RocketLauncher.cpp
+  RuntimeManager.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'RuntimeManager.cpp')
+  
+  SailingState.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'SailingState.cpp')
+  
+  ScoreBox.cpp
+  Shader.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\Shader.cpp(85,26): warning C4267: '=': conversion from 'size_t' to 'GLint', possible loss of data
+  Skybox.cpp
+  Slider.cpp
+  Source.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Source.cpp')
+  
+  StateMachine.cpp
+  Sun.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Sun.cpp')
+  
+  TextChar.cpp
+  TextField.cpp
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\OptionManager.h(51,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'TextField.cpp')
+  
+  Texture.cpp
+  Tree.cpp
+  UBOManager.cpp
+  Water.cpp
+  stb_image.c
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\stb_image.c(501,36): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\ProjectSailing\stb_image.c(514,36): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniform1i
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniform1f
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformLocation
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewActiveTexture
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniformMatrix4fv
+BowlingBall.obj : error LNK2001: unresolved external symbol __imp___glewUniform3fv
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewEnableVertexAttribArray
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewBindVertexArray
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewVertexAttribPointer
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewBindBuffer
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewDeleteVertexArrays
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewBufferData
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewGenVertexArrays
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewGenBuffers
+Canvas.obj : error LNK2001: unresolved external symbol __imp___glewDeleteBuffers
+Display.obj : error LNK2001: unresolved external symbol SDL_GL_SwapWindow
+Display.obj : error LNK2001: unresolved external symbol SDL_GL_DeleteContext
+Display.obj : error LNK2001: unresolved external symbol SDL_Init
+Display.obj : error LNK2001: unresolved external symbol SDL_DestroyWindow
+Display.obj : error LNK2001: unresolved external symbol SDL_Quit
+Display.obj : error LNK2001: unresolved external symbol SDL_GL_SetAttribute
+Display.obj : error LNK2001: unresolved external symbol SDL_GL_CreateContext
+Display.obj : error LNK2001: unresolved external symbol SDL_CreateWindow
+Display.obj : error LNK2001: unresolved external symbol __imp_glewInit
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewFramebufferTexture2D
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewRenderbufferStorage
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewCheckFramebufferStatus
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewFramebufferRenderbuffer
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewGenFramebuffers
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewBindRenderbuffer
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewBindFramebuffer
+FrameBuffer.obj : error LNK2001: unresolved external symbol __imp___glewGenRenderbuffers
+InputHandler.obj : error LNK2001: unresolved external symbol SDL_GetMouseState
+InputHandler.obj : error LNK2001: unresolved external symbol SDL_WarpMouseInWindow
+InputHandler.obj : error LNK2001: unresolved external symbol SDL_PollEvent
+InputHandler.obj : error LNK2001: unresolved external symbol SDL_GetKeyboardFocus
+noiseutils.obj : error LNK2001: unresolved external symbol "public: double __cdecl noise::model::Sphere::GetValue(double,double)const " (?GetValue@Sphere@model@noise@@QEBANNN@Z)
+noiseutils.obj : error LNK2001: unresolved external symbol "public: __cdecl noise::model::Sphere::Sphere(void)" (??0Sphere@model@noise@@QEAA@XZ)
+noiseutils.obj : error LNK2001: unresolved external symbol "public: double __cdecl noise::model::Plane::GetValue(double,double)const " (?GetValue@Plane@model@noise@@QEBANNN@Z)
+noiseutils.obj : error LNK2001: unresolved external symbol "public: __cdecl noise::model::Plane::Plane(void)" (??0Plane@model@noise@@QEAA@XZ)
+noiseutils.obj : error LNK2001: unresolved external symbol "public: double __cdecl noise::model::Cylinder::GetValue(double,double)const " (?GetValue@Cylinder@model@noise@@QEBANNN@Z)
+noiseutils.obj : error LNK2001: unresolved external symbol "public: __cdecl noise::model::Cylinder::Cylinder(void)" (??0Cylinder@model@noise@@QEAA@XZ)
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewUseProgram
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewGetShaderiv
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewCompileShader
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewCreateShader
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewBindAttribLocation
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewCreateProgram
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewGetShaderInfoLog
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewValidateProgram
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewGetProgramiv
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewAttachShader
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewDeleteProgram
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewShaderSource
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewDetachShader
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewGetProgramInfoLog
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewDeleteShader
+Shader.obj : error LNK2001: unresolved external symbol __imp___glewLinkProgram
+UBOManager.obj : error LNK2001: unresolved external symbol __imp___glewBufferSubData
+UBOManager.obj : error LNK2001: unresolved external symbol __imp___glewUniformBlockBinding
+UBOManager.obj : error LNK2001: unresolved external symbol __imp___glewGetUniformBlockIndex
+UBOManager.obj : error LNK2001: unresolved external symbol __imp___glewBindBufferBase
+MSVCRT.lib(exe_main.obj) : error LNK2001: unresolved external symbol main
+G:\Coding in G\Coding Shite\GCU\Portfolio\ProjectSailing\ProjectSailing\x64\Release\ProjectSailing.exe : fatal error LNK1120: 63 unresolved externals
